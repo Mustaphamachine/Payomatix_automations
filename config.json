@@ -1,0 +1,11 @@
+{
+  "system_name": "Payomatix Router",
+  "description": "AI-driven document routing configuration for automated classification and urgency detection.",
+  "routing": {
+    "legal": ["contract", "agreement", "nda", "termination", "legal", "compliance"],
+    "finance": ["invoice", "expense", "reimbursement", "refund", "budget", "payment","payout", "remittance"],
+    "hr": ["termination", "resignation", "employee", "complaint", "hiring", "promotion"],
+    "support": ["bug", "error", "issue", "support", "ticket", "troubleshoot"]
+  },
+  "urgency_keywords": ["urgent", "asap", "immediately", "critical", "high priority", "important"]
+}
